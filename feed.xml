@@ -5,8 +5,32 @@
     <link>https://projectsynapse.ca/</link>
     <description>A weekly deep dive into artificial intelligence — what it means, where it's going, and why it matters. With Jim Love, Marcel Gagné and John Pinard.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 13 Nov 2026 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 20 Nov 2026 12:00:00 +0000</lastBuildDate>
     <atom:link href="https://projectsynapse.ca/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Project Synapse: Demanding Competence From Leaders: Out of Control on</title>
+      <link>https://www.youtube.com/watch?v=5h6BDdJl8NA</link>
+      <guid isPermaLink="false">yt:video:5h6BDdJl8NA</guid>
+      <pubDate>Fri, 20 Nov 2026 12:00:00 +0000</pubDate>
+      <description>Jim Love talks about how we need to demand competence from out political and corporate leaders.</description>
+      <media:thumbnail url="https://i.ytimg.com/vi/5h6BDdJl8NA/hqdefault.jpg" width="480" height="360" />
+    </item>
+    <item>
+      <title>Project Synapse: Out of Control Short Extended</title>
+      <link>https://www.youtube.com/watch?v=dm89qMS_tc0</link>
+      <guid isPermaLink="false">yt:video:dm89qMS_tc0</guid>
+      <pubDate>Fri, 20 Nov 2026 12:00:00 +0000</pubDate>
+      <description>Marcel Gagnê relates a story he got from Reddit that illustrates the theme of this week's Project Synapse - Out of Control. Check out this week's episode on YouTube, Apple Podcasts, Spotify and more...</description>
+      <media:thumbnail url="https://i.ytimg.com/vi/dm89qMS_tc0/hqdefault.jpg" width="480" height="360" />
+    </item>
+    <item>
+      <title>Project Synapse: Out of control</title>
+      <link>https://www.youtube.com/watch?v=MUbeownu2oo</link>
+      <guid isPermaLink="false">yt:video:MUbeownu2oo</guid>
+      <pubDate>Fri, 20 Nov 2026 12:00:00 +0000</pubDate>
+      <description>The hosts banter through the show’s intro before focusing on a sense that “things are out of control,” citing a WallStreetBets suicide-hotline post amid a market crash and discussing cascading system failures involving Microsoft, the FAA, and a reported NSA internal communications outage. They argue politicians and leadership lack technical competence and clear messaging, increasing panic, while emphasizing that many problems stem from aging, underfunded infrastructure and complex, brittle software (PHP, NGINX, Java), not proven AI attacks—more a “perfect storm” of crises.</description>
+      <media:thumbnail url="https://i.ytimg.com/vi/MUbeownu2oo/hqdefault.jpg" width="480" height="360" />
+    </item>
     <item>
       <title>Project Synapse: November 13th Allegedly</title>
       <link>https://www.youtube.com/watch?v=opmcq59pvpA</link>
