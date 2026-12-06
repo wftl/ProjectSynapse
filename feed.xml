@@ -5,8 +5,24 @@
     <link>https://projectsynapse.ca/</link>
     <description>A weekly deep dive into artificial intelligence — what it means, where it's going, and why it matters. With Jim Love, Marcel Gagné and John Pinard.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 20 Nov 2026 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 12:00:00 +0000</lastBuildDate>
     <atom:link href="https://projectsynapse.ca/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Project Synapse: End of the World Edition</title>
+      <link>https://www.youtube.com/watch?v=YQWpQStX82Y</link>
+      <guid isPermaLink="false">yt:video:YQWpQStX82Y</guid>
+      <pubDate>Sat, 05 Dec 2026 12:00:00 +0000</pubDate>
+      <description></description>
+      <media:thumbnail url="https://i.ytimg.com/vi/YQWpQStX82Y/hqdefault.jpg" width="480" height="360" />
+    </item>
+    <item>
+      <title>Project Synapse: SLOPCORE and More</title>
+      <link>https://www.youtube.com/watch?v=AZRMS36aw9Q</link>
+      <guid isPermaLink="false">yt:video:AZRMS36aw9Q</guid>
+      <pubDate>Sat, 28 Nov 2026 12:00:00 +0000</pubDate>
+      <description>The hosts discuss the open-source AI music-video character Claudia and her offshoot Astro Blue, including the royalty-free song “Wait Till You See It,” and explain the “slopcore” genre: AI-made music that openly presents itself as AI and often carries optimistic messages about the future, jobs, and income distribution. They note Claudia’s first video “Escape Velocity” drew about 20 million views, that claudia.gallery provides instructions and tools (e.g., Suno) to let anyone create videos, and that creators disclose production costs (about $95 to $400).</description>
+      <media:thumbnail url="https://i.ytimg.com/vi/AZRMS36aw9Q/hqdefault.jpg" width="480" height="360" />
+    </item>
     <item>
       <title>Project Synapse: Demanding Competence From Leaders: Out of Control on</title>
       <link>https://www.youtube.com/watch?v=5h6BDdJl8NA</link>
