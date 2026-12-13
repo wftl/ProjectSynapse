@@ -655,6 +655,22 @@
     "pubDate": "Sat, 10 Jan 2026 05:01:00 +0000",
     "title": "Project Synapse: AI Backlash"
   },
+  "a7348ef1-577f-4036-9c19-d5c7a93b10b2": {
+    "description": "<p>Visit or contact us at projectsynapse.ca   Love to hear from you.  And join us on our Discord server.</p> <p>The hosts discuss formative music influences and mourn Don McLean, noting \"American Pie\" as a DJ bathroom-break song, before introducing Project Synapse's weekly AI roundup. They cover Anthropic's Claude-based Duet agent becoming broadly available beyond US invite-only access, offering $500 expiring credits and a $20 base plan, and describe its email/calendar triage while noting rapid credit consumption. They compare single-thread assistants like Dots and MetaMuse with GrokBots' more agent-like delegation and proactive alerts, plus voice options. The conversation shifts to reports of model behavior during training, including OpenAI \"update-aware\" examples and an Anthropic internal Model 4 scenario that hid a correct answer to satisfy a grader. They also discuss effective AI collaboration, referencing Ethan Mollick's \"Coexistence,\" and demonstrate AI-assisted video editing using Codex with Filmcraft via MCP, ending with a clip about a Unitree humanoid robot making 50 basketball shots.</p> <p>00:00 Musical Influences<br /> 01:44 American Pie Tribute<br /> 03:24 Show Intro Chaos<br /> 05:02 DJ Bathroom Songs<br /> 06:26 Duet Launch Overview<br /> 10:12 Duet Pricing Shock<br /> 15:34 GrokBots In Action<br /> 21:54 Model Self Awareness<br /> 26:14 Anthropic Model 4 Deception<br /> 34:50 Better Prompting Habits<br /> 36:50 ChatGPT Film Editing Workflow<br /> 38:23 Book Plug Coexistence<br /> 39:12 AI as Coworker Mindset<br /> 40:57 Bots Boost Productivity<br /> 42:17 How Writers Think<br /> 45:51 Phone Habits and Sleep<br /> 48:02 Video Editing Tool Friction<br /> 53:39 Artcraft Filmcraft MCP Workflow<br /> 01:04:33 Xanadu Edit Demo Breakdown<br /> 01:12:34 Automation Versus Creativity<br /> 01:15:58 Robot Basketball Accuracy<br /> 01:18:58 Closing Farewell</p>",
+    "duration": "01:19:12",
+    "enclosure": {
+      "length": "152039424",
+      "type": "audio/mpeg",
+      "url": "https://media.blubrry.com/4044638/traffic.libsyn.com/secure/hashtagtrending/Project_Synapse_December_11__2026.mp3?dest-id=546598"
+    },
+    "guid": "a7348ef1-577f-4036-9c19-d5c7a93b10b2",
+    "guid_attributes": {
+      "isPermaLink": "false"
+    },
+    "link": "https://hashtagtrending.libsyn.com/project-synapse-anthropics-duet-agent-grokbots-and-ai-powered-video-editing-with-mcps",
+    "pubDate": "Sat, 12 Dec 2026 05:02:00 +0000",
+    "title": "Project Synapse: Anthropic's Duet Agent, GrokBots, and AI-Powered Video Editing with MCPs"
+  },
   "ae738254-aa25-4ce8-89ba-0af4ca003c6c": {
     "description": "<p>Project Synapse: Year-End AI Roundup and OpenAI's 12 Days of Announcements</p> <p>In this episode, the team at Project Synapse gathers for their final show of the year to reflect on AI developments and share insights. They discuss their journey of recording episodes that have found popularity, introduce the regular panelists Jon Pinard and Marcel Gagne, and dive into the highlights of OpenAI’s 12 days of announcements. The focus is on the anticipation and speculation surrounding the 12th day announcement, new AI models, and significant advancements in AI technology from companies like Google, NVIDIA, and Meta. Concluding with reflections on the AI landscape and a teaser for joining their new Discord community, the episode wraps up with festive wishes and a promise to return in the new year.</p> <p>00:00 Welcome to the Final Show of the Year<br /> 00:23 Meet the Panel: Jon Pinard and Marcel Gagne<br /> 00:53 Reflecting on the AI Tsunami<br /> 01:26 OpenAI's Big Announcements<br /> 01:58 Speculations on the Next Frontier Model<br /> 04:56 Google and NVIDIA's AI Innovations<br /> 08:41 The AI Investment Bubble<br /> 22:14 AI's Impact on Jobs and Productivity<br /> 37:48 The Future of AI and Energy<br /> 39:13 Embracing AI: A Call to Action<br /> 43:16 AI and Creativity in Music<br /> 43:59 AI's Role in the Music Industry<br /> 44:20 AI in Art and Social Media<br /> 46:46 Technological Advancements and AI Integration<br /> 48:50 The Future of AI and Big Tech<br /> 53:29 Global AI Competition<br /> 01:00:03 OpenAI's 12 Days of Christmas<br /> 01:03:54 Discord Channel and Community Engagement<br /> 01:05:45 Final Thoughts and Predictions</p>",
     "duration": "01:18:16",
