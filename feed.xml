@@ -5,8 +5,24 @@
     <link>https://projectsynapse.ca/</link>
     <description>A weekly deep dive into artificial intelligence — what it means, where it's going, and why it matters. With Jim Love, Marcel Gagné and John Pinard.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 12:00:00 +0000</lastBuildDate>
     <atom:link href="https://projectsynapse.ca/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Project Synapse: Books - What We're Reading This Christmase</title>
+      <link>https://www.youtube.com/watch?v=dfJTzbF8WBY</link>
+      <guid isPermaLink="false">yt:video:dfJTzbF8WBY</guid>
+      <pubDate>Fri, 18 Dec 2026 12:00:00 +0000</pubDate>
+      <description>We included where to find the on Amazon Canada. Anywhere else you can find them is good with us. The Player of Games — Iain M. Marcel’s suggested starting point for the Culture series. John’s already downloaded it. Consider Phlebas — Iain M. The first Culture novel, if you like to start at the beginning. We Are Legion (We Are Bob) — Dennis E. The first book in the Bobiverse series. John’s already read this one. The Terminal Experiment — Robert J. I can’t guarantee your copy will have the same inscription as mine. Hominids — Robert J. Start here for the Raven series.</description>
+      <media:thumbnail url="https://i.ytimg.com/vi/dfJTzbF8WBY/hqdefault.jpg" width="480" height="360" />
+    </item>
+    <item>
+      <title>Project Synapse: Can You Prove I'm Not Real?</title>
+      <link>https://www.youtube.com/watch?v=UooL1RUqWnM</link>
+      <guid isPermaLink="false">yt:video:UooL1RUqWnM</guid>
+      <pubDate>Fri, 18 Dec 2026 12:00:00 +0000</pubDate>
+      <description>If you can't prove whether an artificial intelligence is not conscious, does it really matter whether it is? I've been going down a rabbit hole lately. I have five AI employees. They read my email, make suggestions, do things I haven't asked them to do and, apparently, have opinions about the decisions I make. One of them recently volunteered that it agreed with a business decision I'd made. I hadn't asked. Where does that come from? This week, Marcel Gagné, John Pinard and I take a trip through the increasingly strange world of artificial intelligence.</description>
+      <media:thumbnail url="https://i.ytimg.com/vi/UooL1RUqWnM/hqdefault.jpg" width="480" height="360" />
+    </item>
     <item>
       <title>Project Synapse: Anthropic’s Duet Agent, GrokBots, and AI-Powered Video Editing with MCPs</title>
       <link>https://www.youtube.com/watch?v=MOFejQu9yPA</link>
